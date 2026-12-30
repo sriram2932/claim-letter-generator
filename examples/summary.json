@@ -1,0 +1,13 @@
+{
+  "progress_claim": {
+    "claim_no": 7,
+    "current_period": "1905000.00",
+    "amount_payable": "1877252.50",
+    "percent_complete": "68.35"
+  },
+  "variations": {
+    "approved_total": "123750.00",
+    "proposed_total": "44400.00",
+    "revised_contract_sum": "12523750.00"
+  }
+}
