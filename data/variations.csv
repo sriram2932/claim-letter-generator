@@ -1,0 +1,7 @@
+ref,description,amount,status,instruction_ref,date_instructed
+VO-01,Additional bored piles at grid line 4,48500.00,approved,AI-014,2026-11-18
+VO-02,Omit precast boundary wall panels,-18250.00,approved,AI-021,2026-12-09
+VO-03,Upgrade lift specification to machine-room-less,93500.00,approved,AI-027,2027-01-15
+VO-04,Kitchen joinery upgrade to soft-close fittings,28000.00,proposed,,2027-03-02
+VO-05,Additional EV charging points in basement,16400.00,proposed,,2027-03-20
+VO-06,Smart home package for all units,42000.00,rejected,AI-031,2027-02-11

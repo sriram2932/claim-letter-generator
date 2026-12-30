@@ -1,0 +1,8 @@
+ref,description,contract_amount,previous_certified,cumulative_certified
+A,Preliminaries,850000.00,620000.00,680000.00
+B,Substructure,1650000.00,1650000.00,1650000.00
+C,Superstructure,3200000.00,2240000.00,2720000.00
+D,Architectural works,2850000.00,1140000.00,1710000.00
+E,Mechanical and electrical services,2400000.00,720000.00,1200000.00
+F,External works,950000.00,285000.00,475000.00
+G,Provisional sums,500000.00,0.00,125000.00
